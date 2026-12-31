@@ -45,6 +45,7 @@ jobs:
       opengrep_rules_ref: main
       enable_knip: false
       enable_deadcode: true
+      deadcode_packages: "./main ./linux_route"
       enable_golangci: true
       enable_flutter_analyze: false
       enable_dart_code_linter: false
